@@ -26,9 +26,12 @@ lora-vit-breastmnist/
 │   └── summary.csv
 │
 ├── plots/
-│   ├── plot_1.png
-│   ├── plot_2.png
-│   └── ...
+│   ├── confusion_matrices.png
+│   ├── efficiency_curve.png
+│   ├── metrics_table_extended.png
+│   ├── metrics_table.png
+│   ├── roc_curves.png
+│   └── training_curves.png
 │
 └── checkpoints/
     └── README.md
@@ -47,7 +50,7 @@ lora-vit-breastmnist/
   ```
 
 * `plots/`
-  Contains generated plots and visualization results from the experiment.
+  Contains generated plots and visualization results from the experiment, including confusion matrices, ROC curves, training curves, efficiency curves, and metric summary tables.
 
 * `checkpoints/`
   Contains documentation for the trained model checkpoint files. The actual `.pt` checkpoint files are not included in this repository due to large file size.
